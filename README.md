@@ -2,23 +2,23 @@
 
 由 Windows 定时任务自动从探索VPN节点池（`Desktop\data\nodes.json`）生成并推送；节点变化后自动提交更新并刷新 jsDelivr CDN 缓存。
 
-## 订阅地址（推荐使用 fastly.jsdelivr.net 主地址）
+## 订阅地址（推荐使用 testingcf.jsdelivr.net 主地址）
 
 | 客户端 | 地址 |
 |--------|------|
-| Shadowrocket（小火箭）/ Karing（base64 订阅） | `https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt` |
-| Stash / Karing（Clash 配置） | `https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/clash.yaml` |
-| 明文链接（每行一个节点） | `https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/links.txt` |
-| 统计信息 | `https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/stats.json` |
+| Shadowrocket（小火箭）/ Karing（base64 订阅） | `https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt` |
+| Stash / Karing（Clash 配置） | `https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/clash.yaml` |
+| 明文链接（每行一个节点） | `https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/links.txt` |
+| 统计信息 | `https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/stats.json` |
 
 ### jsDelivr 备用镜像（主地址偶尔不稳定时换用）
 
-- `https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
 - `https://gcore.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
+- `https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
 - `https://quantil.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
 - `https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
 
-Clash 配置把 `sub.txt` 换成 `clash.yaml` 即可。部分网络下 `cdn.jsdelivr.net` 可能连接被重置，优先用 `fastly` / `testingcf`；`gcore` / `quantil` 等镜像的缓存刷新可能略有延迟。直接访问 `raw.githubusercontent.com` 在部分网络不可用，所以不推荐作为手机订阅地址。
+Clash 配置把 `sub.txt` 换成 `clash.yaml` 即可。不同网络/运营商对 jsDelivr 各镜像的连通性不同，实测当前网络下 `testingcf` / `gcore` 稳定，`fastly` / `quantil` / `cdn` 可能连接被重置；某个镜像打不开时换另一个即可。直接访问 `raw.githubusercontent.com` 在部分网络不可用，所以不推荐作为手机订阅地址。
 
 ## 当前内容
 
@@ -26,7 +26,7 @@ Clash 配置把 `sub.txt` 换成 `clash.yaml` 即可。部分网络下 `cdn.jsde
 - 分享链接：574 条（base64 订阅）
 - 代理组：`♻️ 自动选择`（80 个海外节点 url-test）、`🌍 国外节点`（fallback）、`🇨🇳 国内节点`（fallback）、`🚀 节点选择`（手动选择全部节点）
 - 数据更新时间：2026-12-25 08:24:48
-- 发布编号：`20261225123611-1b7a5c49`
+- 发布编号：`20261225124258-1b7a5c49`
 
 ## 说明
 

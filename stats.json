@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-25 12:36:11",
+  "exported_at": "2026-12-25 12:42:58",
   "source_data_dir": "C:\\Users\\admin\\Desktop\\data",
   "source_mtime": "2026-12-25 08:24:48",
   "total_nodes": 576,
@@ -146,20 +146,20 @@
   "domestic_group_count": 30,
   "intl_group_count": 80,
   "select_group_count": 580,
-  "publisher_version": 3,
-  "release_id": "20261225123611-1b7a5c49",
+  "publisher_version": 4,
+  "release_id": "20261225124258-1b7a5c49",
   "content_hash": "1b7a5c49a564051c",
-  "generated_at": "2026-12-25 12:36:11",
+  "generated_at": "2026-12-25 12:42:58",
   "public_urls": {
-    "sub": "https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt",
-    "clash": "https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/clash.yaml",
-    "links": "https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/links.txt",
-    "stats": "https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/stats.json"
+    "sub": "https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt",
+    "clash": "https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/clash.yaml",
+    "links": "https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/links.txt",
+    "stats": "https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/stats.json"
   },
   "mirrors": [
-    "https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
     "https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
     "https://gcore.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
+    "https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
     "https://quantil.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
     "https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/"
   ],
