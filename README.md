@@ -2,23 +2,23 @@
 
 由 Windows 定时任务自动从探索VPN节点池（`Desktop\data\nodes.json`）生成并推送；节点变化后自动提交更新并刷新 jsDelivr CDN 缓存。
 
-## 订阅地址（推荐使用 jsDelivr CDN）
+## 订阅地址（推荐使用 fastly.jsdelivr.net 主地址）
 
 | 客户端 | 地址 |
 |--------|------|
-| Shadowrocket（小火箭）/ Karing（base64 订阅） | `https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt` |
-| Stash / Karing（Clash 配置） | `https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/clash.yaml` |
-| 明文链接（每行一个节点） | `https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/links.txt` |
-| 统计信息 | `https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/stats.json` |
+| Shadowrocket（小火箭）/ Karing（base64 订阅） | `https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt` |
+| Stash / Karing（Clash 配置） | `https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/clash.yaml` |
+| 明文链接（每行一个节点） | `https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/links.txt` |
+| 统计信息 | `https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/stats.json` |
 
 ### jsDelivr 备用镜像（主地址偶尔不稳定时换用）
 
-- `https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
 - `https://gcore.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
 - `https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
 - `https://quantil.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
+- `https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
 
-Clash 配置把 `sub.txt` 换成 `clash.yaml` 即可。
+Clash 配置把 `sub.txt` 换成 `clash.yaml` 即可。部分网络下 `cdn.jsdelivr.net` 可能连接被重置，优先用 `fastly` / `gcore` / `testingcf` / `quantil`。直接访问 `raw.githubusercontent.com` 在部分网络不可用，所以不推荐作为手机订阅地址。
 
 ## 当前内容
 
