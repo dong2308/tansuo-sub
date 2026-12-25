@@ -21,7 +21,7 @@ GitHub Pages 在每次 push 后约 1 分钟自动构建，页面缓存 `max-age=
 - `https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/stats.json`
 
 其他 jsDelivr 镜像：把域名换成 `gcore.jsdelivr.net`、`fastly.jsdelivr.net`、`quantil.jsdelivr.net`、`cdn.jsdelivr.net` 即可。
-注意：jsDelivr 对 `@main` 分支有约 12 小时缓存（`s-maxage=43200`），发布脚本会调用 purge 接口刷新并校验，但 jsDelivr 对同一路径的 purge 有约 1 小时节流，所以备用镜像可能比主地址晚一些生效；`cdn.jsdelivr.net` 在当前网络经常被重置，不推荐。`raw.githubusercontent.com` 在部分网络无法直连，不推荐作为手机订阅地址。
+注意：jsDelivr 对 `@main` 分支有约 12 小时缓存（`s-maxage=43200`），发布脚本会调用 purge 接口并校验，但实测 jsDelivr 的刷新可能延迟数分钟到数小时（同一路径 purge 还有约 1 小时节流），所以备用镜像仅作应急，可能明显晚于主地址；`cdn.jsdelivr.net` 在当前网络经常被重置，不推荐。`raw.githubusercontent.com` 在部分网络无法直连，不推荐作为手机订阅地址。
 
 ## 当前内容
 
@@ -29,7 +29,7 @@ GitHub Pages 在每次 push 后约 1 分钟自动构建，页面缓存 `max-age=
 - 分享链接：574 条（base64 订阅）
 - 代理组：`♻️ 自动选择`（80 个海外节点 url-test）、`🌍 国外节点`（fallback）、`🇨🇳 国内节点`（fallback）、`🚀 节点选择`（手动选择全部节点）
 - 数据更新时间：2026-12-25 08:24:48
-- 发布编号：`20261225125514-1b7a5c49`
+- 发布编号：`20261225131057-1b7a5c49`
 
 ## 说明
 
