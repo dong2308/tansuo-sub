@@ -1,0 +1,165 @@
+{
+  "exported_at": "2026-12-25 12:32:10",
+  "source_data_dir": "C:\\Users\\admin\\Desktop\\data",
+  "source_mtime": "2026-12-25 08:24:48",
+  "total_nodes": 576,
+  "link_count": 574,
+  "link_types": {
+    "vmess": 224,
+    "http": 58,
+    "anytls": 14,
+    "ss": 116,
+    "vless": 50,
+    "hysteria2": 11,
+    "socks5": 21,
+    "trojan": 79,
+    "hysteria": 1
+  },
+  "skipped_links": [
+    [
+      "🇨🇳CN_1|2.1MB/s|P002-260618",
+      "wireguard",
+      "no-link-scheme"
+    ],
+    [
+      "🇨🇳CN_2|3.0MB/s|P002-260618",
+      "wireguard",
+      "no-link-scheme"
+    ]
+  ],
+  "proxy_types": {
+    "vmess": 224,
+    "http": 58,
+    "anytls": 14,
+    "ss": 116,
+    "vless": 50,
+    "hysteria2": 11,
+    "socks5": 21,
+    "trojan": 79,
+    "wireguard": 2,
+    "hysteria": 1
+  },
+  "countries_top": [
+    [
+      "CN",
+      244
+    ],
+    [
+      "??",
+      84
+    ],
+    [
+      "HK",
+      71
+    ],
+    [
+      "US",
+      49
+    ],
+    [
+      "SG",
+      23
+    ],
+    [
+      "JP",
+      19
+    ],
+    [
+      "TH",
+      14
+    ],
+    [
+      "TW",
+      14
+    ],
+    [
+      "NL",
+      10
+    ],
+    [
+      "DE",
+      10
+    ],
+    [
+      "KR",
+      7
+    ],
+    [
+      "BR",
+      6
+    ],
+    [
+      "MY",
+      5
+    ],
+    [
+      "VN",
+      3
+    ],
+    [
+      "GB",
+      2
+    ],
+    [
+      "RO",
+      2
+    ],
+    [
+      "FI",
+      2
+    ],
+    [
+      "CA",
+      2
+    ],
+    [
+      "IE",
+      1
+    ],
+    [
+      "EE",
+      1
+    ],
+    [
+      "IR",
+      1
+    ],
+    [
+      "MX",
+      1
+    ],
+    [
+      "PH",
+      1
+    ],
+    [
+      "ES",
+      1
+    ],
+    [
+      "FR",
+      1
+    ]
+  ],
+  "nodes_with_positive_delay": 102,
+  "auto_group_count": 80,
+  "domestic_group_count": 30,
+  "intl_group_count": 80,
+  "select_group_count": 580,
+  "content_hash": "1b7a5c49a564051c",
+  "generated_at": "2026-12-25 12:32:10",
+  "public_urls": {
+    "sub": "https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt",
+    "clash": "https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/clash.yaml",
+    "links": "https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/links.txt",
+    "stats": "https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/stats.json"
+  },
+  "mirrors": [
+    "https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
+    "https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
+    "https://gcore.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
+    "https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
+    "https://quantil.jsdelivr.net/gh/dong2308/tansuo-sub@main/"
+  ],
+  "repo": "https://github.com/dong2308/tansuo-sub"
+}
