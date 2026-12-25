@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-25 12:33:39",
+  "exported_at": "2026-12-25 12:36:11",
   "source_data_dir": "C:\\Users\\admin\\Desktop\\data",
   "source_mtime": "2026-12-25 08:24:48",
   "total_nodes": 576,
@@ -146,9 +146,10 @@
   "domestic_group_count": 30,
   "intl_group_count": 80,
   "select_group_count": 580,
-  "publisher_version": 2,
+  "publisher_version": 3,
+  "release_id": "20261225123611-1b7a5c49",
   "content_hash": "1b7a5c49a564051c",
-  "generated_at": "2026-12-25 12:33:39",
+  "generated_at": "2026-12-25 12:36:11",
   "public_urls": {
     "sub": "https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt",
     "clash": "https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/clash.yaml",
@@ -157,8 +158,8 @@
   },
   "mirrors": [
     "https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
-    "https://gcore.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
     "https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
+    "https://gcore.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
     "https://quantil.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
     "https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/"
   ],

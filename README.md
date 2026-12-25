@@ -13,12 +13,12 @@
 
 ### jsDelivr 备用镜像（主地址偶尔不稳定时换用）
 
-- `https://gcore.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
 - `https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
+- `https://gcore.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
 - `https://quantil.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
 - `https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt`
 
-Clash 配置把 `sub.txt` 换成 `clash.yaml` 即可。部分网络下 `cdn.jsdelivr.net` 可能连接被重置，优先用 `fastly` / `gcore` / `testingcf` / `quantil`。直接访问 `raw.githubusercontent.com` 在部分网络不可用，所以不推荐作为手机订阅地址。
+Clash 配置把 `sub.txt` 换成 `clash.yaml` 即可。部分网络下 `cdn.jsdelivr.net` 可能连接被重置，优先用 `fastly` / `testingcf`；`gcore` / `quantil` 等镜像的缓存刷新可能略有延迟。直接访问 `raw.githubusercontent.com` 在部分网络不可用，所以不推荐作为手机订阅地址。
 
 ## 当前内容
 
@@ -26,6 +26,7 @@ Clash 配置把 `sub.txt` 换成 `clash.yaml` 即可。部分网络下 `cdn.jsde
 - 分享链接：574 条（base64 订阅）
 - 代理组：`♻️ 自动选择`（80 个海外节点 url-test）、`🌍 国外节点`（fallback）、`🇨🇳 国内节点`（fallback）、`🚀 节点选择`（手动选择全部节点）
 - 数据更新时间：2026-12-25 08:24:48
+- 发布编号：`20261225123611-1b7a5c49`
 
 ## 说明
 
