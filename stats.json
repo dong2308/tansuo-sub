@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-25 12:42:58",
+  "exported_at": "2026-12-25 12:55:14",
   "source_data_dir": "C:\\Users\\admin\\Desktop\\data",
   "source_mtime": "2026-12-25 08:24:48",
   "total_nodes": 576,
@@ -146,22 +146,31 @@
   "domestic_group_count": 30,
   "intl_group_count": 80,
   "select_group_count": 580,
-  "publisher_version": 4,
-  "release_id": "20261225124258-1b7a5c49",
+  "publisher_version": 5,
+  "release_id": "20261225125514-1b7a5c49",
   "content_hash": "1b7a5c49a564051c",
-  "generated_at": "2026-12-25 12:42:58",
+  "generated_at": "2026-12-25 12:55:14",
+  "primary": "github-pages",
   "public_urls": {
+    "sub": "https://dong2308.github.io/tansuo-sub/sub.txt",
+    "clash": "https://dong2308.github.io/tansuo-sub/clash.yaml",
+    "links": "https://dong2308.github.io/tansuo-sub/links.txt",
+    "stats": "https://dong2308.github.io/tansuo-sub/stats.json"
+  },
+  "jsdelivr_urls": {
     "sub": "https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/sub.txt",
     "clash": "https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/clash.yaml",
     "links": "https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/links.txt",
     "stats": "https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/stats.json"
   },
   "mirrors": [
+    "https://dong2308.github.io/tansuo-sub",
     "https://testingcf.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
     "https://gcore.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
     "https://fastly.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
     "https://quantil.jsdelivr.net/gh/dong2308/tansuo-sub@main/",
     "https://cdn.jsdelivr.net/gh/dong2308/tansuo-sub@main/"
   ],
-  "repo": "https://github.com/dong2308/tansuo-sub"
+  "repo": "https://github.com/dong2308/tansuo-sub",
+  "pages_url": "https://dong2308.github.io/tansuo-sub/"
 }
